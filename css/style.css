@@ -1,0 +1,312 @@
+body{
+padding:0;
+margin:0;
+font-family:"Poppins",sans-serif;
+}
+
+.header-page{
+background-color:#009eee;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 60px;
+}
+
+.logo{
+width:150px;
+}
+
+.header-page a{
+padding:0 15px;
+color:#ffff;
+text-decoration:none;
+}
+
+.header-page a:hover{
+background-color:#51c5ff;
+border-radius:25px;
+padding:10px;
+}
+
+.home-btn{
+background-color:#51c5ff;
+border-radius:25px;
+padding:20px;
+}
+
+.btn{
+background-color:#ff516e;
+color:#ffff;
+border:none;
+border-radius:20px;
+padding:10px 18px;
+font-weight:bolder;
+cursor:pointer;
+}
+
+.Landing-page{
+background-color:#009eee;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:50px 60px;
+border-radius:0 0 40px 40px;
+color:#ffff;
+}
+
+.Landing-page-left{
+width:500px;
+}
+
+.search-bar{
+border:none;
+outline:none;
+border-radius:30px;
+padding:15px 60px;
+}
+
+.Landing-page button{
+position:absolute;
+left:300px;
+height:47px;
+border-radius:30px;
+padding:0 25px;
+}
+
+.Landing-page button:hover{
+background-color:#0084c7;
+}
+
+.landing-page-image img{
+border-radius:20px;
+width:300px;
+}
+
+.Trending-container{
+padding:50px 60px;
+}
+
+.Trending-container h6{
+color:#ff516e;
+margin-bottom:0;
+font-size:15px;
+}
+
+.Trending-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.Trending-header h2{
+margin-top:0;
+}
+
+.Trending-card{
+padding:30px 60px 50px 60px;
+display:flex;
+justify-content:center;
+align-items:center;
+gap:30px;
+}
+
+.card{
+background-color:#eeee;
+width:261px;
+border-radius:20px;
+}
+
+.card-img img{
+border-radius:20px;
+width:100%;
+}
+
+.card-info{
+padding:15px;
+}
+
+.categories{
+color:grey;
+margin-bottom:5px;
+}
+
+.details{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.title{
+margin:0;
+}
+
+.icon img{
+width:35px;
+}
+
+.icon{
+background-color:#ff516e;
+border-radius:20px;
+height:35px;
+display:flex;
+align-items:center;
+justify-content:center;
+}
+
+.top-games-container{
+padding:50px 60px;
+}
+
+.top-games-container h6{
+color:#ff516e;
+margin-bottom:0;
+font-size:15px;
+}
+
+.top-games-header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.top-games-header h2{
+margin-top:0;
+}
+
+/* TOP GAMES CARDS */
+
+.top-games-card{
+padding:30px 60px;
+display:flex;
+gap:30px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.top-card{
+background:#f5f5f5;
+border-radius:20px;
+text-align:center;
+padding:15px;
+width:200px;
+}
+
+.top-card img{
+width:100%;
+border-radius:15px;
+}
+
+.top-card h4{
+margin:10px 0;
+}
+
+/* FOOTER */
+
+footer{
+background:#009eee;
+color:white;
+text-align:center;
+padding:30px;
+margin-top:60px;
+border-radius:40px 40px 0 0;
+}
+
+
+@media (max-width: 768px){
+
+/* HEADER */
+
+.header-page{
+flex-direction: column;
+padding: 15px;
+gap: 10px;
+}
+
+.nav-bar{
+display: flex;
+flex-direction: column;
+align-items: center;
+}
+
+.header-page a{
+padding: 8px 0;
+}
+
+/* LANDING */
+
+.Landing-page{
+flex-direction: column;
+text-align: center;
+padding: 30px 20px;
+}
+
+.Landing-page-left{
+width: 100%;
+}
+
+.landing-page-image img{
+width: 100%;
+max-width: 300px;
+margin-top: 20px;
+}
+
+/* SEARCH */
+
+.search-bar{
+width: 100%;
+padding: 12px;
+margin-bottom: 10px;
+}
+
+.Landing-page button{
+position: static;
+width: 100%;
+}
+
+/* TRENDING */
+
+.Trending-header{
+flex-direction: column;
+gap: 10px;
+}
+
+.Trending-card{
+flex-direction: column;
+padding: 20px;
+}
+
+/* CARDS */
+
+.card{
+width: 100%;
+}
+
+/* TOP GAMES */
+
+.top-games-header{
+flex-direction: column;
+gap: 10px;
+}
+
+.top-games-card{
+padding: 20px;
+}
+
+.top-card{
+width: 100%;
+}
+
+/* FOOTER */
+
+footer{
+padding: 20px;
+font-size: 14px;
+}
+
+}
+
+
+
+
+
+
